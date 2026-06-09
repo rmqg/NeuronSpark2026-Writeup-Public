@@ -2,7 +2,11 @@
 
 This is the public, sanitized copy of our NeuronSpark 2026 writeups and reproducible code. The original private writeup repository contains audit-only evidence, logs, submitted answer archives, platform screenshots, and package build artifacts; those files are intentionally not included here.
 
-Team: `老婆太多了`
+## Team Information
+
+- Team name: `老婆太多了`
+- Award: NeuronSpark 2026 三等奖
+- Public repository maintainer: `rmqg`
 
 ## Contents
 
