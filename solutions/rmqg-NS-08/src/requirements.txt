@@ -1,0 +1,5 @@
+# NS-2026-08 agent dependencies
+# Python >= 3.12
+# Final agent.py uses Python standard library only — no third-party packages required.
+# Local verification (check_format, public/valid checker) requires the official checker
+# bundled with the competition data; it has no additional pip dependencies beyond stdlib.

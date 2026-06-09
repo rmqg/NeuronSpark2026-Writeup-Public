@@ -1,0 +1,13 @@
+{
+  "model": "qwen3:4b-instruct-2507-fp16",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "parameter_count_public_label": "4.0B",
+  "ollama_quantization": "F16",
+  "license": "Apache-2.0",
+  "temperature": 0.0,
+  "top_p": 0.8,
+  "top_k": 20,
+  "repeat_penalty": 1.05,
+  "num_ctx": 4096,
+  "num_predict": 128
+}

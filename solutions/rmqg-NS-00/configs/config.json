@@ -1,0 +1,19 @@
+{
+  "data_dir": "data",
+  "output_dir": "outputs/baseline_v2",
+  "model_name": "small_cnn",
+  "pretrained": false,
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs": 15,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "val_ratio": 0.2,
+  "seed": 42,
+  "num_workers": 0,
+  "label_smoothing": 0.1,
+  "amp": false,
+  "mixup_alpha": 0.2,
+  "debug_probe": false,
+  "data_parallel": false
+}
